@@ -3,6 +3,13 @@ Minecraft Pixel Art Maker
 © gd-codes 2020
 */
 
+/** 
+ * Minimum Minecraft Bedrock Edition version required to apply the generated behaviour packs.
+ * This may be lower than or equal to the game version described in the site UI (typically the latest stable release),
+ * depending on whether the map colouring changes in all the intermediate game releases were backward compatible.
+ */
+const MIN_ENGINE_VERSION = [1, 26, 50];
+
 /** Colours that are selected on creation of a new image form. */
 const default_palette = Array.from(Colours.keys()).join(' ');
 
@@ -854,7 +861,7 @@ function writeBhvPack(images, uuids) {
       description: $("#bpackDescInput").val(),
       uuid: uuids[0],
       version: [1,0,0],
-      min_engine_version: [1,26,50]
+      min_engine_version: MIN_ENGINE_VERSION
     },
     modules: [{
       description: "Created with https://gd-codes.github.io/mc-pixelart-maker, on " + 

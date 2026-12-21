@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  GAME_VERSION: "26.50"
+  GAME_VERSION: "26.70"
 
 jobs:
   build:

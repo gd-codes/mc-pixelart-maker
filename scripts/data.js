@@ -17,14 +17,14 @@
  */
 const Colours = new Map([["white", {
     name: "White Dye",
-    description: "White Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: Snow, Snow layers, Powder snow, Lodestone, Target block",
+    description: "White Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: Snow, Snow layers, Powder snow; Snow bricks and their slabs, walls, stairs; <br/> Lodestone; Target block",
     id: 'white_concrete []',
     is_dye: true, is_terc: false, is_biomevar: false, is_greyscale: true,
     rgb: [220, 220, 220, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRgAbWluZWNyYWZ0OndoaXRlX2NvbmNyZXRlCgYAc3RhdGVzAAMHAHZlcnNpb24DABUBAAoTAGJsb2NrX3Bvc2l0aW9uX2RhdGEAAAAACRYAc3RydWN0dXJlX3dvcmxkX29yaWdpbgMDAAAArf///8X///9TAAAAAA=="
 }], ["lightgray", {
     name: "Light Gray Dye",
-    description: "Light Gray Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: Poplar Planks, Logs, Stripped Logs, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure plates, Signs &amp; Hanging Signs, Slabs and Stairs; <br/> Structure blocks; Pale Moss & Pale Moss Carpets, Pale Hanging Moss",
+    description: "Light Gray Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: Poplar Planks, Logs, Stripped Logs, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure plates, Signs &amp; Hanging Signs, Slabs, Stairs &amp; Shelves; <br/> Structure blocks; Pale Moss &amp; Pale Moss Carpets, Pale Hanging Moss",
     id: 'light_gray_concrete []',
     is_dye: true, is_terc: false, is_biomevar: false, is_greyscale: true,
     rgb: [132, 132, 132, 255],
@@ -59,14 +59,14 @@ const Colours = new Map([["white", {
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRYAbWluZWNyYWZ0OnJlZF9jb25jcmV0ZQoGAHN0YXRlcwADBwB2ZXJzaW9uAwAVAQAKEwBibG9ja19wb3NpdGlvbl9kYXRhAAAAAAkWAHN0cnVjdHVyZV93b3JsZF9vcmlnaW4DAwAAAK3////F////WAAAAAA="
 }], ["orange", {
     name: "Orange Dye",
-    description: "Orange Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: Acacia Planks, Fences, Fence Gates, Doors, Trapdoors, Pressure plates, Signs &amp; Hanging Signs, Slabs, Stairs, Vertical Logs &amp; Stripped logs (any orientation) <br/> Copper (waxed or unwaxed); Cut Copper blocks, slabs, stairs; Copper Doors, Bulbs, Grates, Chiseled Blocks <br/> Red Sand, Red Sandstone &amp; all its Cut, Smooth, Chiseled variants, their Slabs, Walls, Stairs <br/> Honey block, Honeycomb block; Undyed Terracotta; Lightning rods; Pumpkins, Carved Pumpkins, Jack O' Lanterns; Orange Poplar leaves; Creaking Heart (active or inactive), Open Eyeblossoms",
+    description: "Orange Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: Acacia Planks, Fences, Fence Gates, Doors, Trapdoors, Pressure plates, Signs &amp; Hanging Signs, Slabs, Stairs, Shelves; Vertical Logs &amp; Stripped logs (any orientation) <br/> Copper (waxed or unwaxed); Cut Copper blocks, slabs, stairs; Copper Doors, Bulbs, Grates, Chiseled Blocks &amp; lightning rods <br/> Red Sand, Red Sandstone &amp; all its Cut, Smooth, Chiseled variants, their Slabs, Walls, Stairs <br/> Honey block, Honeycomb block; Undyed Terracotta; Pumpkins, Carved Pumpkins, Jack O' Lanterns; Orange Poplar leaves; Creaking Heart (active or inactive), Open Eyeblossoms",
     id: 'orange_concrete []',
     is_dye: true, is_terc: true, is_biomevar: false, is_greyscale: false,
     rgb: [186, 109, 44, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRkAbWluZWNyYWZ0Om9yYW5nZV9jb25jcmV0ZQoGAHN0YXRlcwADBwB2ZXJzaW9uAwAVAQAKEwBibG9ja19wb3NpdGlvbl9kYXRhAAAAAAkWAHN0cnVjdHVyZV93b3JsZF9vcmlnaW4DAwAAAK3////F////WQAAAAA="
 }], ["yellow", {
     name: "Yellow Dye",
-    description: "Yellow Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: All Bamboo Planks, Doors, Trapdoors, Fences, Gates, Signs &amp; Hanging Signs, Slabs, Stairs &amp; Pressure Plates, Blocks of Bamboo, Block of Stripped Bamboo, Bamboo Mosaic, Mosaic slabs &amp; stairs;<br/>Sulfur, Polished Sulfur, Sulfur Bricks &amp; all their slabs, walls, stairs; Chiseled Sulfur <br/> Horn Coral block; Yellow Poplar leaves; Hay bales, Bee Nest, Sponge, Wet Sponge",
+    description: "Yellow Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: All Bamboo Planks, Doors, Trapdoors, Fences, Gates, Signs &amp; Hanging Signs, Slabs, Stairs &amp; Shelves; Pressure Plates, Blocks of Bamboo, Block of Stripped Bamboo, Bamboo Mosaic, Mosaic slabs &amp; stairs;<br/>Sulfur, Polished Sulfur, Sulfur Bricks &amp; all their slabs, walls, stairs; Chiseled Sulfur <br/> Horn Coral block; Yellow Poplar leaves; Hay bales, Bee Nest, Sponge, Wet Sponge",
     id: 'yellow_concrete []',
     is_dye: true, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [197, 197, 44, 255],
@@ -94,7 +94,7 @@ const Colours = new Map([["white", {
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRcAbWluZWNyYWZ0OmN5YW5fY29uY3JldGUKBgBzdGF0ZXMAAwcAdmVyc2lvbgMAFQEAChMAYmxvY2tfcG9zaXRpb25fZGF0YQAAAAAJFgBzdHJ1Y3R1cmVfd29ybGRfb3JpZ2luAwMAAACt////xf///10AAAAA"
 }], ["lightblue", {
     name: "Light Blue Dye",
-    description: "Light Blue Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: Soul Fire",
+    description: "Light Blue Concrete, Concrete Powder, Wool, Carpets, Stained Glass Blocks, Shulker boxes, Glazed Terracotta <br/> <i>Also</i>: Soul Fire; Icicles",
     id: 'light_blue_concrete []',
     is_dye: true, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [88, 132, 186, 255],
@@ -241,21 +241,21 @@ const Colours = new Map([["white", {
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24CAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwsBAAAAAQAAAAAAAAAJCABlbnRpdGllcwAAAAAACgcAcGFsZXR0ZQoHAGRlZmF1bHQJDQBibG9ja19wYWxldHRlCgEAAAAIBABuYW1lGABtaW5lY3JhZnQ6cGlua193b29sX3NsYWIKBgBzdGF0ZXMIFwBtaW5lY3JhZnQ6dmVydGljYWxfaGFsZgYAYm90dG9tAAMHAHZlcnNpb24hPBUBAAoTAGJsb2NrX3Bvc2l0aW9uX2RhdGEAAAAACRYAc3RydWN0dXJlX3dvcmxkX29yaWdpbgMDAAAAQAAAAMT///9AAAAAAA=="
 }], ["whiteterc", {
     name: "White Terracotta",
-    description: "White Terracotta <br/> <i>Also</i>: Calcite; Cherry Planks, Vertical Logs, Vertical Stripped Logs, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs &amp Stairs",
+    description: "White Terracotta <br/> <i>Also</i>: Calcite and its slabs, walls, stairs; Polished Calcite and its slabs, walls, stairs; Polished Calcite Bricks and their slabs, walls, stairs; Calcite Pillar; <br/> Cherry Planks, Vertical Logs, Stripped Logs (any orientation), Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs, Stairs &amp; Shelves",
     id: 'white_terracotta []',
     is_dye: false, is_terc: true, is_biomevar: false, is_greyscale: false,
     rgb: [180, 152, 138, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRoAbWluZWNyYWZ0OndoaXRlX3RlcnJhY290dGEKBgBzdGF0ZXMAAwcAdmVyc2lvbgMAFQEAChMAYmxvY2tfcG9zaXRpb25fZGF0YQAAAAAJFgBzdHJ1Y3R1cmVfd29ybGRfb3JpZ2luAwMAAACu////xf///1MAAAAA"
 }], ["lightgrayterc", {
     name: "Light Gray Terracotta",
-    description: "Light Gray Terracotta <br/> <i>Also</i>: Exposed Copper (waxed or unwaxed); Cut Exposed Copper blocks, slabs, stairs; Exposed Copper Doors, Bulbs, Grates, Chiseled Blocks <br/> Mud Bricks &amp; Mud Brick Slabs, walls and stairs",
+    description: "Light Gray Terracotta <br/> <i>Also</i>: Exposed Copper (waxed or unwaxed); Cut Exposed Copper blocks, slabs, stairs; Exposed Copper Doors, Bulbs, Grates, Chiseled Blocks &amp; Exposed Copper Lightning Rods <br/> Mud Bricks &amp; Mud Brick Slabs, walls and stairs",
     id: 'light_gray_terracotta []',
     is_dye: false, is_terc: true, is_biomevar: false, is_greyscale: false,
     rgb: [116, 92, 84, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZR8AbWluZWNyYWZ0OmxpZ2h0X2dyYXlfdGVycmFjb3R0YQoGAHN0YXRlcwADBwB2ZXJzaW9uASgVAQAKEwBibG9ja19wb3NpdGlvbl9kYXRhAAAAAAkWAHN0cnVjdHVyZV93b3JsZF9vcmlnaW4DAwAAALn////F////QAAAAAA="
 }], ["grayterc", {
     name: "Gray Terracotta",
-    description: "Gray Terracotta <br/> <i>Also</i>: Tuff / Polished Tuff / Tuff Bricks and all their slabs, stairs, walls &amp; Chiseled Tuff blocks <br/> Cherry Wood, Horizontal Cherry Logs",
+    description: "Gray Terracotta <br/> <i>Also</i>: Tuff / Polished Tuff / Tuff Bricks and all their slabs, stairs, walls &amp; Chiseled Tuff blocks <br/> Cherry Wood",
     id: 'gray_terracotta []',
     is_dye: false, is_terc: true, is_biomevar: false, is_greyscale: false,
     rgb: [49, 35, 30, 255],
@@ -283,7 +283,7 @@ const Colours = new Map([["white", {
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRgAbWluZWNyYWZ0OnJlZF90ZXJyYWNvdHRhCgYAc3RhdGVzAAMHAHZlcnNpb24DABUBAAoTAGJsb2NrX3Bvc2l0aW9uX2RhdGEAAAAACRYAc3RydWN0dXJlX3dvcmxkX29yaWdpbgMDAAAArv///8X///9YAAAAAA=="
 }], ["orangeterc", {
     name: "Orange Terracotta",
-    description: "Orange Terracotta <br/> <i>Also</i>: Resin, Resin Bricks & Slabs, Walls, Stairs, Chiseled Resin",
+    description: "Orange Terracotta <br/> <i>Also</i>: Resin, Resin Bricks &amp; Slabs, Walls, Stairs, Chiseled Resin",
     id: 'orange_terracotta []',
     is_dye: false, is_terc: true, is_biomevar: false, is_greyscale: false,
     rgb: [137, 70, 31, 255],
@@ -346,49 +346,49 @@ const Colours = new Map([["white", {
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRwAbWluZWNyYWZ0Om1hZ2VudGFfdGVycmFjb3R0YQoGAHN0YXRlcwADBwB2ZXJzaW9uAwAVAQAKEwBibG9ja19wb3NpdGlvbl9kYXRhAAAAAAkWAHN0cnVjdHVyZV93b3JsZF9vcmlnaW4DAwAAAK7////F////YQAAAAA="
 }], ["pinkterc", {
     name: "Pink Terracotta",
-    description: "Pink Terracotta <br/> <i>Also</i>: Stripped Cherry Wood, Horizontal Stripped Cherry Logs",
+    description: "Pink Terracotta <br/> <i>Also</i>: Stripped Cherry Wood (any orientation)",
     id: 'pink_terracotta []',
     is_dye: false, is_terc: true, is_biomevar: false, is_greyscale: false,
     rgb: [138, 66, 67, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRkAbWluZWNyYWZ0OnBpbmtfdGVycmFjb3R0YQoGAHN0YXRlcwADBwB2ZXJzaW9uAwAVAQAKEwBibG9ja19wb3NpdGlvbl9kYXRhAAAAAAkWAHN0cnVjdHVyZV93b3JsZF9vcmlnaW4DAwAAAK7////F////YgAAAAA="
 }], ["oak", {
     name: "Oak",
-    description: "Oak Planks, Vertical Logs, Stripped Logs, Wood, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs &amp; Stairs;<br/> All Colours of Banners; <br/> Bamboo Shoots, Dead Bushes, Crafting Table, Cartography Table, Fletching Table, Smithing table, Bookshelves &amp; Chiseled Bookshelves, Lecterns, Composters, Barrels, Beehives, Chests, Trapped Chests, Noteblocks, Daylight Sensors, Looms; Allow block",
+    description: "Oak Planks, Vertical Logs, Stripped Logs, Wood, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs, Stairs &amp; Shelves;<br/> All Colours of Banners; <br/> Bamboo Shoots, Dead Bushes, Crafting Table, Cartography Table, Fletching Table, Smithing table, Bookshelves &amp; Chiseled Bookshelves, Lecterns, Composters, Barrels, Beehives, Chests, Trapped Chests, Noteblocks, Daylight Sensors, Looms; Allow block",
     id: 'oak_planks []',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [123, 102, 62, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRQAbWluZWNyYWZ0Om9ha19wbGFua3MKBgBzdGF0ZXMAAwcAdmVyc2lvbgMAFQEAChMAYmxvY2tfcG9zaXRpb25fZGF0YQAAAAAJFgBzdHJ1Y3R1cmVfd29ybGRfb3JpZ2luAwMAAACu////xf///2QAAAAA"
 }], ["spruce", {
     name: "Spruce",
-    description: "Spruce Planks, Vertical Logs, Stripped Logs, Wood, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs &amp; Stairs;<br/> Campfire, Soul Campfire, Podzol; Mangrove Roots, Muddy Mangrove Roots; Horizontal Oak &amp; Jungle Logs; Poplar Wood",
+    description: "Spruce Planks, Vertical Logs, Stripped Logs, Wood, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs, Stairs &amp; Shelves;<br/> Campfire, Soul Campfire, Podzol; Mangrove Roots, Muddy Mangrove Roots, Mangrove Shelves; Horizontal Oak &amp; Jungle Logs; Poplar Wood",
     id: 'spruce_planks []',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [111, 74, 42, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRcAbWluZWNyYWZ0OnNwcnVjZV9wbGFua3MKBgBzdGF0ZXMAAwcAdmVyc2lvbgMAFQEAChMAYmxvY2tfcG9zaXRpb25fZGF0YQAAAAAJFgBzdHJ1Y3R1cmVfd29ybGRfb3JpZ2luAwMAAACu////xf///2QAAAAA"
 }], ["crimson", {
     name: "Crimson",
-    description: "Crimson Planks, Logs, Stripped Logs, Fences, Fence Gates, Doors &amp; Stairs",
+    description: "Crimson Planks, Logs, Stripped Logs, Fences, Fence Gates, Doors, Stairs &amp; Shelves",
     id: 'crimson_planks []',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [127, 54, 83, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRgAbWluZWNyYWZ0OmNyaW1zb25fcGxhbmtzCgYAc3RhdGVzAAMHAHZlcnNpb24BChIBAAoTAGJsb2NrX3Bvc2l0aW9uX2RhdGEAAAAACRYAc3RydWN0dXJlX3dvcmxkX29yaWdpbgMDAAAA2P///wMAAABEAAAAAA=="
 }], ["warped", {
     name: "Warped",
-    description: "Warped Planks, Logs, Stripped Logs, Fences, Fence Gates, Doors &amp; Stairs <br/> Weathered Copper (waxed or unwaxed); Cut Weathered Copper blocks, slabs, stairs; Weathered Copper Doors, Bulbs, Grates, Chiseled Blocks",
+    description: "Warped Planks, Logs, Stripped Logs, Fences, Fence Gates, Doors, Stairs &amp; Shelves <br/> Weathered Copper (waxed or unwaxed); Cut Weathered Copper blocks, slabs, stairs; Weathered Copper Doors, Bulbs, Grates, Chiseled Blocks &amp; Weathered Copper Lightning Rods <br/> Chiseled Soulshale",
     id: 'warped_planks []',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [50, 122, 120, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRcAbWluZWNyYWZ0OndhcnBlZF9wbGFua3MKBgBzdGF0ZXMAAwcAdmVyc2lvbgEKEgEAChMAYmxvY2tfcG9zaXRpb25fZGF0YQAAAAAJFgBzdHJ1Y3R1cmVfd29ybGRfb3JpZ2luAwMAAADZ////AwAAAEQAAAAA"
 }], ["dirt", {
     name: "Dirt",
-    description: "Coarse Dirt, Dirt, Farmland, Dirt Path, Brown Mushroom, Brown Mushroom Block, Jukebox, Packed Mud <br/> Jungle Planks, Vertical Logs, Stripped Logs, Wood, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs &amp; Stairs <br/> Granite / Polished Granite and all its slabs, walls, stairs",
+    description: "Coarse Dirt, Dirt, Farmland, Dirt Path, Brown Mushroom, Brown Mushroom Block, Jukebox, Packed Mud <br/> Jungle Planks, Vertical Logs, Stripped Logs, Wood, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs, Stairs &amp; Shelves <br/> Granite / Polished Granite and all its slabs, walls, stairs",
     id: 'dirt ["dirt_type"="coarse"]',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [130, 94, 66, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZQ4AbWluZWNyYWZ0OmRpcnQKBgBzdGF0ZXMICQBkaXJ0X3R5cGUGAGNvYXJzZQADBwB2ZXJzaW9uAQoSAQAKEwBibG9ja19wb3NpdGlvbl9kYXRhAAAAAAkWAHN0cnVjdHVyZV93b3JsZF9vcmlnaW4DAwAAANr///8DAAAARAAAAAA="
 }], ["sand", {
     name: "Sand",
-    description: "Sandstone &amp; all its Cut, Smooth, Chiseled variants, their Slabs, Walls &amp; Stairs; Sand, Suspicious Sand <br/> Birch Planks, Vertical Logs, Stripped Logs, Wood, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs &amp; Stairs <br/> End Stone, End Stone Bricks and its slabs, walls, stairs <br/> Bone Blocks, Glowstone, Scaffolding, Ochre Froglight, Turtle Eggs",
+    description: "Sandstone &amp; all its Cut, Smooth, Chiseled variants, their Slabs, Walls &amp; Stairs; Sand, Suspicious Sand <br/> Birch Planks, Vertical Logs, Stripped Logs, Wood, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs, Stairs &amp; Shelves <br/> End Stone, End Stone Bricks and its slabs, walls, stairs <br/> Bone Blocks, Glowstone, Scaffolding, Ochre Froglight, Turtle Eggs",
     id: 'sandstone []',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [213, 201, 140, 255],
@@ -402,7 +402,7 @@ const Colours = new Map([["white", {
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZQ4AbWluZWNyYWZ0OmNsYXkKBgBzdGF0ZXMAAwcAdmVyc2lvbgEKEgEAChMAYmxvY2tfcG9zaXRpb25fZGF0YQAAAAAJFgBzdHJ1Y3R1cmVfd29ybGRfb3JpZ2luAwMAAADc////AwAAAEQAAAAA"
 }], ["stone", {
     name: "Stone",
-    description: "Stone, Cobblestone blocks and all their slabs, stairs, walls; Smooth stone, Smooth stone slabs; <br/> Andesite / Polished Andesite and all their slabs, walls, stairs <br/>Cobblestone / Mossy Cobblestone / Stone Bricks, slabs, walls and stairs; All types of Infested Stone; Cracked Stone Bricks, Chiseled Stone Bricks; Mossy Stone Bricks, Slabs, walls &amp; stairs <br/> All stone Ores; Gravel, Suspicious Gravel; Bedrock; Horizontal Pale Oak Logs, Pale Oak Wood <br/> Furnaces, Blast Furnaces, Smokers, Cauldrons, Stonecutters, Observers, Hoppers, Pistons, Sticky pistons, Ender Chests, Dispensers, Droppers, Mob spawners, Trial Spawners, Vaults & Ominous Vaults, Crafters; Horizontal Acacia Logs; Deny blocks",
+    description: "Stone, Cobblestone blocks and all their slabs, stairs, walls; Smooth stone, Smooth stone slabs; <br/> Andesite / Polished Andesite and all their slabs, walls, stairs <br/>Cobblestone / Mossy Cobblestone / Stone Bricks, slabs, walls and stairs; All types of Infested Stone; Cracked Stone Bricks, Chiseled Stone Bricks; Mossy Stone Bricks, Slabs, walls &amp; stairs <br/> All stone Ores; Gravel, Suspicious Gravel; Bedrock; Horizontal Pale Oak Logs, Pale Oak Wood <br/> Furnaces, Blast Furnaces, Smokers, Cauldrons, Stonecutters, Observers, Hoppers, Pistons, Sticky pistons, Ender Chests, Dispensers, Droppers, Mob spawners, Trial Spawners, Vaults &amp; Ominous Vaults, Crafters; Horizontal Acacia Logs; Deny blocks",
     id: 'stone []',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: true,
     rgb: [96, 96, 96, 255],
@@ -423,21 +423,21 @@ const Colours = new Map([["white", {
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRQAbWluZWNyYWZ0Om5ldGhlcnJhY2sKBgBzdGF0ZXMAAwcAdmVyc2lvbgEKEgEAChMAYmxvY2tfcG9zaXRpb25fZGF0YQAAAAAJFgBzdHJ1Y3R1cmVfd29ybGRfb3JpZ2luAwMAAADf////AwAAAEQAAAAA"
 }], ["quartz", {
     name: "Quartz",
-    description: "Block of Quartz, Smooth Quartz and their slabs &amp; stairs, Quartz bricks, Quartz pillar, Chiseled Quartz <br/> Pale Oak Planks, Vertical Logs, Stripped Logs, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs &amp Stairs <br/> Horizontal Birch Logs; Sea Lanterns; Diorite / Polished Diorite and all their slabs, stairs, walls",
+    description: "Block of Quartz, Smooth Quartz and their slabs &amp; stairs, Quartz bricks, Quartz pillar, Chiseled Quartz <br/> Pale Oak Planks, Vertical Logs, Stripped Logs, Stripped Wood, Fences, Fence Gates, Doors, Trapdoors, Pressure Plates, Signs &amp; Hanging Signs, Slabs, Stairs &amp; Shelves <br/> Horizontal Birch Logs; Sea Lanterns; Diorite / Polished Diorite and all their slabs, stairs, walls",
     id: 'quartz_block []',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: true,
     rgb: [220, 217, 211, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRYAbWluZWNyYWZ0OnF1YXJ0el9ibG9jawoGAHN0YXRlcwgLAGNoaXNlbF90eXBlBwBkZWZhdWx0CAsAcGlsbGFyX2F4aXMBAHkAAwcAdmVyc2lvbgEKEgEAChMAYmxvY2tfcG9zaXRpb25fZGF0YQAAAAAJFgBzdHJ1Y3R1cmVfd29ybGRfb3JpZ2luAwMAAADg////AwAAAEQAAAAA"
 }], ["oxicopper", {
     name: "Oxidised Copper",
-    description: "Oxidised Copper (waxed or unwaxed); Cut Oxidised Copper blocks, slabs, stairs; Oxidised Copper Doors, Bulbs, Grates, Chiseled Blocks <br/> Warped Nylium",
+    description: "Oxidised Copper (waxed or unwaxed); Cut Oxidised Copper blocks, slabs, stairs; Oxidised Copper Doors, Bulbs, Grates, Chiseled Blocks &amp; Oxidised Copper Lightning Rods <br/> Warped Nylium",
     id: 'waxed_oxidized_copper []',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [18, 108, 115, 255],
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZR8AbWluZWNyYWZ0OndheGVkX294aWRpemVkX2NvcHBlcgoGAHN0YXRlcwADBwB2ZXJzaW9uAQoSAQAKEwBibG9ja19wb3NpdGlvbl9kYXRhAAAAAAkWAHN0cnVjdHVyZV93b3JsZF9vcmlnaW4DAwAAAOL///8DAAAARAAAAAA="
 }], ["foliage", {
     name: "Foliage",
-    description: "Azalea leaves, Flowering Azalea Leaves, All short and double tall flowers, All saplings except Cherry & Pale Oak; Cactus, Bamboo Shoots, Small Dripleaf, Big Dripleaf, Kelp, Hanging Roots, Spore blossom, Lilypad, Sugarcane, Double tall Grass, Double tall Ferns, Azalea, Flowering Azalea, Mangrove Propagules, Pitcher Pods, Wildflowers, Bush & Firefly Bush",
+    description: "Azalea leaves, Flowering Azalea Leaves, All short and double tall flowers, All saplings except Cherry &amp; Pale Oak; Cactus, Bamboo Shoots, Small Dripleaf, Big Dripleaf, Kelp, Hanging Roots, Spore blossom, Lilypad, Sugarcane, Double tall Grass, Double tall Ferns, Azalea, Flowering Azalea, Mangrove Propagules, Pitcher Pods, Wildflowers, Bush &amp; Firefly Bush",
     id: 'azalea_leaves ["persistent_bit"=true]',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [0, 106, 0, 255],
@@ -570,7 +570,7 @@ const Colours = new Map([["white", {
     structure: "CgAAAw4AZm9ybWF0X3ZlcnNpb24BAAAACQQAc2l6ZQMDAAAAAQAAAAEAAAABAAAACgkAc3RydWN0dXJlCQ0AYmxvY2tfaW5kaWNlcwkCAAAAAwEAAAAAAAAAAwEAAAD/////CQgAZW50aXRpZXMAAAAAAAoHAHBhbGV0dGUKBwBkZWZhdWx0CQ0AYmxvY2tfcGFsZXR0ZQoBAAAACAQAbmFtZRcAbWluZWNyYWZ0Om11c2hyb29tX3N0ZW0KBgBzdGF0ZXMDEgBodWdlX211c2hyb29tX2JpdHMPAAAAAAMHAHZlcnNpb24BKBUBAAoTAGJsb2NrX3Bvc2l0aW9uX2RhdGEAAAAACRYAc3RydWN0dXJlX3dvcmxkX29yaWdpbgMDAAAAuf///8X///9AAAAAAA=="
 }], ["ice", {
     name: "Ice",
-    description: "Blue Ice, Packed Ice, Ice",
+    description: "Blue Ice, Ice, Brittle Ice, Ice Crystals, Packed Ice &amp; Packed Ice Bricks, Slabs, Stairs, Walls &amp; Chiseled Packed Ice",
     id: 'blue_ice []',
     is_dye: false, is_terc: false, is_biomevar: false, is_greyscale: false,
     rgb: [138, 138, 220, 255],
